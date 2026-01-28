@@ -12,7 +12,7 @@ tsParticles.load("tsparticles", {
         shape: { type: "circle" },
         opacity: { value: 1, random: true },
         size: { value: 2, random: true },
-        move: { enable: true, speed: 0.5 },
+        move: { enable: true, speed: 0.3 },
         twinkle: {
           particles: {
             enable: true,

@@ -78,6 +78,14 @@ Site
 
 ---
 
+## 🌍 Idiomas
+
+- 🇧🇷 **Português** (Nativo)
+- 🇺🇸 **Inglês** (Fluente)
+- 🇩🇪 **Alemão** (Aprendendo)
+
+---
+
 ## 📬 Contato
 
 - [Instagram](https://instagram.com/feyre_dev)

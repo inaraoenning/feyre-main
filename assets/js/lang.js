@@ -10,6 +10,10 @@ const translations = {
   }
 };
 
+// Adicionar tradução de "idiomas" no objeto translations
+translations.pt.idiomas = 'Idiomas';
+translations.en.idiomas = 'Languages';
+
 // Variável que irá guardar a instância do Typed.js para poder destruir e recriar conforme o idioma
 let typedInstance = null;
 
