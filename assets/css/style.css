@@ -424,9 +424,11 @@ ul li a {
 
 /* Mobile responsive */
 @media (max-width: 768px) {
+  html,
   body {
     height: auto;
     min-height: 100vh;
+    overflow-x: hidden;
   }
 
   .navbar {
@@ -452,33 +454,58 @@ ul li a {
   .container {
     height: auto;
     min-height: 100vh;
-    padding: 90px 20px 100px;
+    padding: 100px 20px 140px;
   }
 
   .heroContainer {
     flex-direction: column-reverse;
     padding: 0;
-    gap: 30px;
+    gap: 25px;
     justify-content: center;
+    width: 100%;
+  }
+
+  .imgContainer,
+  .card {
+    max-width: 100%;
+  }
+
+  .card {
+    padding: 8px;
   }
 
   .card img {
-    max-width: 260px;
+    max-width: 100%;
+    width: 260px;
+    border-radius: 40px 12px 40px 12px;
+  }
+
+  .textContainer {
+    width: 100%;
   }
 
   .textContainer h1 {
-    font-size: 2.5rem;
+    font-size: 2.2rem;
   }
 
   .textContainer p {
     font-size: 1rem;
+    word-break: break-word;
+    overflow-wrap: break-word;
   }
 
   .main {
     width: 100%;
-    max-width: 350px;
-    padding: 20px;
+    max-width: 100%;
+    padding: 15px;
     height: auto;
+    min-height: 30px;
+  }
+
+  .main p {
+    max-width: 100%;
+    word-break: break-word;
+    overflow-wrap: break-word;
   }
 
   .wrapper {
@@ -486,21 +513,28 @@ ul li a {
     right: 0;
     transform: none;
     padding: 0 10px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
   }
 
   .toolbar {
     width: 100%;
+    max-width: 100%;
     height: auto;
+    display: flex;
     flex-wrap: wrap;
     padding: 8px;
-    gap: 5px;
+    gap: 8px;
     border-radius: 10px 10px 0 0;
+    justify-content: center;
   }
 
   .toolbarItem {
     width: 40px;
     height: 40px;
     margin: 0;
+    flex: 0 0 auto;
   }
 
   .toolbarLink i {
@@ -514,23 +548,27 @@ ul li a {
 
 @media (max-width: 480px) {
   .container {
-    padding: 80px 15px 90px;
+    padding: 90px 15px 130px;
   }
 
   .textContainer h1 {
-    font-size: 2rem;
+    font-size: 1.9rem;
   }
 
   .card img {
-    max-width: 220px;
+    width: 200px;
   }
 
   .toolbarItem {
-    width: 35px;
-    height: 35px;
+    width: 36px;
+    height: 36px;
   }
 
   .toolbarLink i {
-    font-size: 20px;
+    font-size: 22px;
+  }
+
+  .main {
+    padding: 10px;
   }
 }
