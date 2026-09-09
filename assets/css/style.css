@@ -19,7 +19,7 @@
 
 html,
 body {
-  font-family: 'Outfit', sans-serif;
+  font-family: "Outfit", sans-serif;
   color: white;
   height: 100vh;
 }
@@ -56,7 +56,7 @@ body {
   transition: ease 0.4s;
 
   font-size: 16px;
-  font-family: 'Outfit', sans-serif;
+  font-family: "Outfit", sans-serif;
   font-weight: 500;
   z-index: 1000;
 }
@@ -253,7 +253,7 @@ body {
 
 .card:before,
 .card:after {
-  content: '';
+  content: "";
   position: absolute;
   left: 0;
   top: 0;
@@ -279,11 +279,15 @@ body {
 }
 
 .col:nth-of-type(2) .imgContainer:nth-of-type(1) .card:before {
-  background-image: url('https://www.nasa.gov/sites/default/files/styles/full_width/public/thumbnails/image/pia22474-2000.jpg?itok=cajl1lYH');
+  background-image: url("https://www.nasa.gov/sites/default/files/styles/full_width/public/thumbnails/image/pia22474-2000.jpg?itok=cajl1lYH");
 }
 
 .card:after {
-  background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 50%, rgba(0, 0, 0, 0.89) 100%);
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 50%,
+    rgba(0, 0, 0, 0.89) 100%
+  );
 }
 
 .card img {
@@ -381,7 +385,7 @@ p {
   border-top-right-radius: 10px;
   margin: 0;
   padding: 5px;
-  background-color: rgba(55, 66, 77, 0.25);
+  /* background-color: rgba(55, 66, 77, 0.25); */
   list-style: none;
 }
 
@@ -416,4 +420,117 @@ ul li a {
   padding: 20px;
   display: flex;
   gap: 10px;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  body {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .navbar {
+    width: auto;
+    height: auto;
+    flex-direction: row;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 0 0 20px 20px;
+    padding: 8px 16px;
+    gap: 10px;
+  }
+
+  .language {
+    flex-direction: row;
+    gap: 10px;
+    padding: 0;
+  }
+
+  .container {
+    height: auto;
+    min-height: 100vh;
+    padding: 90px 20px 100px;
+  }
+
+  .heroContainer {
+    flex-direction: column-reverse;
+    padding: 0;
+    gap: 30px;
+    justify-content: center;
+  }
+
+  .card img {
+    max-width: 260px;
+  }
+
+  .textContainer h1 {
+    font-size: 2.5rem;
+  }
+
+  .textContainer p {
+    font-size: 1rem;
+  }
+
+  .main {
+    width: 100%;
+    max-width: 350px;
+    padding: 20px;
+    height: auto;
+  }
+
+  .wrapper {
+    left: 0;
+    right: 0;
+    transform: none;
+    padding: 0 10px;
+  }
+
+  .toolbar {
+    width: 100%;
+    height: auto;
+    flex-wrap: wrap;
+    padding: 8px;
+    gap: 5px;
+    border-radius: 10px 10px 0 0;
+  }
+
+  .toolbarItem {
+    width: 40px;
+    height: 40px;
+    margin: 0;
+  }
+
+  .toolbarLink i {
+    font-size: 24px;
+  }
+
+  .languages {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 80px 15px 90px;
+  }
+
+  .textContainer h1 {
+    font-size: 2rem;
+  }
+
+  .card img {
+    max-width: 220px;
+  }
+
+  .toolbarItem {
+    width: 35px;
+    height: 35px;
+  }
+
+  .toolbarLink i {
+    font-size: 20px;
+  }
 }
